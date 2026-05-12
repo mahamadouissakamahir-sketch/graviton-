@@ -1,2 +1,2 @@
 # graviton-
-Un petit jeu mobile 2D
+Gravity switching arcade game made with Kivy
